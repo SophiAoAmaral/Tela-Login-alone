@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto", sans-serif;
+    box-sizing: border-box;
+}
+body{
+    background-image: url(imgs/background.jpg);
+    object-fit: cover;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+#container{
+    min-height: 400px;
+    min-width: 400px;
+    background-color: rgba(88, 86, 86, 0.219);
+    padding: 2rem;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.459);
+    box-shadow: 2px 2px 2px 2px  rgba(0, 0, 0, 0.233);
+}
+h1{
+    text-align: center;
+    color: white;
+    margin: 20px;
+}
+
+#inputs{
+    display: flex;
+    flex-direction: column;
+    
+}
+
+ #inputs input{
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 15px;
+    border-radius: 15px;
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+}
+input::placeholder{
+    color: white;
+    font-size: 1rem;
+}
+
+#remember{
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+    color: white;
+    margin-top: 5px;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+#remember span{
+    margin-left: 5px;
+
+}
+
+#remember p>a{
+    text-decoration: none;
+    color: rgb(170, 200, 240);
+}
+
+#remember p>a:hover{
+    text-decoration: underline;
+}
+
+button{
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 15px;
+    border-radius: 15px;
+    border: 1px solid white;
+    background-color: transparent;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    opacity: 0.9;
+}
+button:hover{
+    opacity: 1;
+}
+
+#container p{
+    color: white;
+    padding: 5px;
+    text-align: center;
+}
+#container p>a{
+    text-decoration: none;
+    color: rgb(170, 200, 240);
+}
+#container p>a:hover{
+    text-decoration: underline;
+}
